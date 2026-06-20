@@ -1,0 +1,14 @@
+@import url("https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap");
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+body { margin: 0; min-width: 320px; min-height: 100vh; background-color: #0a0f0a; color: #e8f0e8; font-family: 'Inter', sans-serif; }
+* { box-sizing: border-box; }
+button, input, select { font: inherit; }
+@keyframes ticker { from { transform: translateX(0); } to { transform: translateX(-50%); } }
+.ticker-track { animation: ticker 45s linear infinite; }
+@keyframes sensor-pulse { 0%, 100% { opacity: 1; r: 5; } 50% { opacity: .45; r: 9; } }
+.sensor-pulse { animation: sensor-pulse 1.4s ease-in-out infinite; }
+::-webkit-scrollbar { width: 7px; height: 7px; }
+::-webkit-scrollbar-thumb { background: #1a2e1a; border-radius: 999px; }
